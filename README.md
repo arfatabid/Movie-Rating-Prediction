@@ -120,16 +120,8 @@ Random Forest works perfectly without extra installations and gives good accurac
 ## 📊 Visualizations
 
 ### ⭐ Rating Distribution
-This chart shows how ratings are spread across all movies.
-![Rating Distribution](rating_distribution.png)
-
-### ⭐ Ratings Per User (Top 20 Users)
-This chart shows the top 20 users who rated the most movies.
-![Ratings Per User](ratings_per_user.png)
-
+### ⭐ Ratings Per User (Top 20 User)
 ### ⭐ Actual vs Predicted Ratings
-This plot compares true ratings vs model predictions to show model accuracy.
-![Actual vs Predicted](actual_vs_predicted.png)
 
 # 👤 Author
 **Arfat Abid**
